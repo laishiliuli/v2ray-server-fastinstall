@@ -1,0 +1,33 @@
+# 项目规则文件不上传远端
+AGENTS.md
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / Rust / 通用构建产物
+node_modules/
+dist/
+build/
+target/
+
+# 本机与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# 运行日志、密钥和真实配置
+*.log
+.env
+*.key
+*.pem
+secrets/
+runtime/
