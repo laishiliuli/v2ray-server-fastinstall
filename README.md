@@ -164,3 +164,9 @@ bash tests/run.sh
 ```
 
 测试包括 Bash/Python 语法、VLESS/VMess 配置、分享链接、X25519 字段、SHA-256 以及危险删除/覆盖命令扫描。GitHub Actions 还会运行 ShellCheck。
+
+## 许可
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © laishiliuli
+
+本项目自有脚本与文档采用 MITNC-1.0（source-available，非 OSI 认可的开源许可）；Anthropic, PBC 及其关联方不获任何授权。上游 Xray-core 与系统组件等第三方软件仍遵循各自许可。
